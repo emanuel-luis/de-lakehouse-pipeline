@@ -13,7 +13,7 @@ dependencies = [
     "pydantic>=2.14,<3",
     "pydantic-settings>=2.16,<3",
     "dbt-core>=1.12,<1.13",
-    "dbt-duckdb>=1.11,<1.12",
+    "dbt-duckdb>=1.11,<1.13",
 ]
 
 [project.optional-dependencies]
@@ -35,7 +35,7 @@ dev = [
     "pytest-cov>=7.0",
 ]
 # edr CLI that builds the Elementary report (make site). Not a default group.
-site = ["elementary-data[dbt1-duckdb]==0.26.1"]
+site = ["elementary-data[dbt1-duckdb]==0.26.2"]
 
 [build-system]
 requires = ["uv_build>=0.13.5,<0.14"]
