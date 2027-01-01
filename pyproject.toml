@@ -38,7 +38,7 @@ dev = [
 site = ["elementary-data[dbt1-duckdb]==0.26.2"]
 
 [build-system]
-requires = ["uv_build>=0.13.5,<0.14"]
+requires = ["uv_build>=0.13.5,<0.15"]
 build-backend = "uv_build"
 
 [tool.ruff]
